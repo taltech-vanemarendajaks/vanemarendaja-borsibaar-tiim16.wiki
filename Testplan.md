@@ -6,7 +6,7 @@
 
 **Test approach:**
 
-**Test environment: **
+**Test environment:**
 Dev environment during during docker compose. Currently backend container can be deployed even when tests fail because tests are run in separate container.
 
 **Entry and exit criteria:**
