@@ -1,7 +1,7 @@
 **Testing objectives:**
 
 **Testing levels (e.g. unit, integration, system):**
-Unit testing, integration testing
+Unit testing, integration testing, regression testing.
 
 **Test scope:** Backend
 
