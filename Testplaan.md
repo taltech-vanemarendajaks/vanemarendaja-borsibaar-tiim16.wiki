@@ -81,15 +81,15 @@ Kuna kõik 5 meeskonnaliiget asuvad Eesti erinevates kohtades, siis töötamine 
 
 Nimi ja roll tiimis?
 
-Artur - 
+Artur - Testinseneer
 
-Haldi - 
+Haldi - Testijuht
 
-Kevin – tootejuht?
+Kevin – Testinseneer
 
-Kerdo - 
+Kerdo - Funktsionaalsed testijad
 
-Marina - 
+Marina - Funktsionaalsed testijad
 
 **1. Testijuht (Test Manager) – 1 liige**
 
