@@ -87,7 +87,7 @@ Haldi - Testijuht
 
 Kevin – Testinseneer
 
-Kerdo - Funktsionaalsed testijad
+Kerdo?/Artur - Funktsionaalsed testijad
 
 Marina - Funktsionaalsed testijad
 
