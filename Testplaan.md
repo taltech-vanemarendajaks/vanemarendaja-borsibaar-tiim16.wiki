@@ -306,3 +306,5 @@ Faasid – tegevused – ülesanded
 
 Tasakaal testimise ja raporteerimise vahel. Kas analüüsida või rohkem testida? Testimine peab võtma rohkem aega. Kui see võtab liiga kaua aega, on valed protsessid. 
 
+
+ * Testcase1 [[TestCase– Vale hinnastamine suure nõudluse korral]]
