@@ -76,15 +76,23 @@ Peamine fookus on **automaattestimisel**, mida toetab käsitsi testimine.
 ## 6. Entry and Exit Criteria
 
 ### Entry Criteria
-- Kood kompileerub edukalt
-- Docker-keskkond on käivitatud
-- Andmebaasi migratsioonid rakenduvad korrektselt
+Testimine võib alata, kui on täidetud järgmised tingimused:
+
+- Rakenduse lähtekood on builditav ilma kriitiliste vigadeta.
+- Backend ja frontend käivituvad Docker keskkonnas.
+- PostgreSQL andmebaas ja Liquibase migratsioonid on edukalt rakendatud.
+- Peamised API endpoint’id on implementeeritud ja dokumenteeritud.
+- Testkeskkond ja testandmed on ette valmistatud.
+- Unit- ja integratsioonitestide raamistikud on seadistatud.
 
 ### Exit Criteria
-- Kõik planeeritud testid on teostatud
-- Kriitilised vead on parandatud
-- Integratsioonitestid läbivad edukalt
-- Testimise tulemused on dokumenteeritud
+Testimine loetakse lõpetatuks, kui:
+
+- Kõik planeeritud testjuhtumid on käivitatud.
+- Kõik kriitilised ja kõrge prioriteediga vead on parandatud või dokumenteeritud.
+- Unit- ja integratsioonitestide läbivuse määr on vähemalt 80%.
+- Rakenduse põhifunktsionaalsus (autentimine, jookide ost, hinnamuutuse loogika) töötab ootuspäraselt.
+- Testimise tulemused ja leitud defektid on dokumenteeritud GitHubis või testiaruandes.
 
 ---
 
@@ -102,20 +110,46 @@ Peamine fookus on **automaattestimisel**, mida toetab käsitsi testimine.
 ## 8. Risks and Assumptions
 
 ### Risks
-- Piiratud ajakava testimiseks
-- Ebapiisav testkatvus
-- Muudatused nõuetes
+
+Projekti testimisega seotud riskid:
+
+- Piiratud aeg testimise läbiviimiseks õppeprojekti raames.
+- Ebapiisav automaattestide katvus backendis või frontendis.
+- Integratsioonivead frontend’i ja backend API vahel.
+- Muudatused nõuetes arenduse käigus.
+- Docker keskkonna või andmebaasi konfiguratsioonivead.
+- OAuth2 või JWT autentimise konfiguratsiooniprobleemid.
+- Testandmete puudumine või ebarealistlikkus.
+
+Riskide maandamine:
+
+- Automatiseeritud testide kasutamine.
+- Regulaarne koodi ülevaatus.
+- Testkeskkonna dokumenteerimine.
 
 ### Assumptions
-- Projekt on õppeotstarbeline
-- Testimine toimub arenduskeskkonnas
-- Kasutatakse standardseid Spring Boot ja Next.js parimaid praktikaid
+
+Testimise planeerimisel tehakse järgmised eeldused:
+
+- Projekt on õppeotstarbeline ja ei tööta production koormuse all.
+- Testimine toimub lokaalses või Docker arenduskeskkonnas.
+- Kasutajad kasutavad kaasaegset veebibrauserit.
+- Backend ja frontend arendatakse paralleelselt ning API leping on teada.
+- Testandmed on piisavad põhistsenaariumide kontrollimiseks.
 
 ---
 
 ## 9. Test Deliverables
 
+Testimise käigus valmivad järgmised artefaktid:
+
 - Test Plan dokument
-- Unit- ja integratsioonitestid
-- Postmani testkollektsioonid
-- Testimise kokkuvõte ja defektide loetelu
+- Testjuhtumite kirjeldused (test cases)
+- Unit-testid backendis ja frontendis
+- Integratsioonitestid (Spring Boot Test, Testcontainers)
+- Postmani testkollektsioonid REST API jaoks
+- Testimise raport (Test Summary Report), mis sisaldab:
+  - testide tulemusi
+  - leitud defekte
+  - parandatud vigade kirjeldusi
+- GitHub repository commit history ja CI testide tulemused
