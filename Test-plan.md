@@ -16,22 +16,22 @@ Peamised eesmärgid:
 ## 2. Testing Levels
 
 ### Unit Testing
-- Üksikute komponentide ja meetodite testimine.
-- Backend: teenused, utiliidid, mapperid.
-- Frontend: abifunktsioonid, hook’id, lihtsad komponendid.
-
-**Tööriistad:** JUnit 5, Mockito, Jest, Testing Library
+Testitakse:
+- Teenuseklasside loogikat
+- Hinnamuutuse algoritmi
+- Valideerimisloogikat
 
 ### Integration Testing
-- Komponentide omavahelise koostöö testimine.
-- Backend: Controller–Service–Repository kihid, PostgreSQL, Liquibase.
-- Frontend: API päringud ja vastuste töötlemine.
-
-**Tööriistad:** Spring Boot Test, Testcontainers, Postman
+Testitakse:
+- REST API ja andmebaasi koostööd
+- Spring Boot repository kihte
+- Autentimise töövoogu
 
 ### System Testing
-- Rakenduse testimine tervikuna kasutaja vaatenurgast.
-- Põhistsenaariumid: sisselogimine, kaitstud ressurssidele ligipääs, andmete kuvamine UI-s.
+Testitakse:
+- Kasutaja töövoogu brauseris
+- Joogi ostmise protsessi algusest lõpuni
+- Frontend ja backend integratsiooni
 
 ---
 
@@ -52,10 +52,11 @@ Peamised eesmärgid:
 
 ### Out of Scope (Välja jäetud)
 
-- Jõudlustestimine (performance testing)
-- Penetration testing ja turvaaudit
-- Production deployment ja pilveinfrastruktuuri testimine
-- Mobiilibrauserite detailne ühilduvustestimine
+- Kõik planeeritud testjuhtumid on käivitatud
+- Kõik kriitilised vead on parandatud või dokumenteeritud
+- Unit testide coverage vähemalt 70%
+- CI pipeline läbib edukalt
+- Põhifunktsionaalsus töötab ilma kriitiliste vigadeta
 
 
 ---
