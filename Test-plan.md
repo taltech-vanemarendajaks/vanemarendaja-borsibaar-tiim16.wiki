@@ -161,6 +161,14 @@ Projekti testimisega seotud riskid:
 - OAuth2 või JWT autentimise konfiguratsiooniprobleemid.
 - Testandmete puudumine või ebarealistlikkus.
 
+| Risk | Mõju | Tõenäosus | Prioriteet |
+|------|------|--------|--------|
+| Ebapiisav testkatvus | Kõrge | Keskmine | Kõrge |
+| Integratsioonivead frontend ja backend vahel | Kõrge | Keskmine | Kõrge |
+| Muudatused nõuetes arenduse käigus | Keskmine | Keskmine | Keskmine |
+| Docker keskkonna konfiguratsioonivead | Keskmine | Madal | Madal |
+| Piiratud aeg testimiseks | Keskmine | Kõrge | Kõrge |
+
 Riskide maandamine:
 
 - Automatiseeritud testide kasutamine.
