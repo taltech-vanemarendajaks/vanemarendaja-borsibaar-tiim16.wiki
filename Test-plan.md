@@ -37,17 +37,26 @@ Peamised eesmärgid:
 
 ## 3. Test Scope
 
-### Testimise alla kuulub:
-- Backend REST API
+### In Scope (Testimise alla kuulub)
+
+- Backend REST API (CRUD operatsioonid, valideerimine, error handling)
 - Autentimine ja autoriseerimine (JWT, OAuth2)
+- Joogihindade muutumise äriloogika
 - PostgreSQL andmebaas ja Liquibase migratsioonid
 - Frontend ja backend integratsioon
+- Põhilised kasutajastsenaariumid:
+  - sisselogimine
+  - jookide vaatamine
+  - ostu sooritamine
 - Docker-põhine arenduskeskkond
 
-### Välja jäetud:
-- Jõudlustestimine
-- Turvatestimine (penetration testing)
-- Production-keskkonna testimine
+### Out of Scope (Välja jäetud)
+
+- Jõudlustestimine (performance testing)
+- Penetration testing ja turvaaudit
+- Production deployment ja pilveinfrastruktuuri testimine
+- Mobiilibrauserite detailne ühilduvustestimine
+
 
 ---
 
@@ -65,11 +74,42 @@ Peamine fookus on **automaattestimisel**, mida toetab käsitsi testimine.
 
 ## 5. Test Environment
 
-- Backend: Java 21, Spring Boot 3.5.5
-- Frontend: Next.js, TypeScript, Tailwind CSS, Shadcn UI
-- Database: PostgreSQL, Liquibase
-- Infrastructure: Docker, Docker Compose
-- Tools: JUnit, Mockito, Jest, Postman, Git
+Testimine toimub lokaalses arenduskeskkonnas Docker Compose abil.
+
+Keskkonna kirjeldus:
+
+Backend:
+- Java 21
+- Spring Boot 3.5.5
+- Spring Security (OAuth2, JWT)
+
+Frontend:
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Shadcn UI
+
+Database:
+- PostgreSQL
+- Liquibase migratsioonid
+
+Infrastructure:
+- Docker
+- Docker Compose
+
+Testing tools:
+- JUnit 5
+- Mockito
+- Spring Boot Test
+- Testcontainers
+- Jest
+- Testing Library
+- Postman
+
+Testandmed:
+- Testimiseks kasutatakse lokaalseid testandmeid.
+- Andmebaasi olek taastatakse vajadusel migratsioonide abil.
+
 
 ---
 
@@ -144,12 +184,19 @@ Testimise planeerimisel tehakse järgmised eeldused:
 Testimise käigus valmivad järgmised artefaktid:
 
 - Test Plan dokument
-- Testjuhtumite kirjeldused (test cases)
-- Unit-testid backendis ja frontendis
-- Integratsioonitestid (Spring Boot Test, Testcontainers)
-- Postmani testkollektsioonid REST API jaoks
-- Testimise raport (Test Summary Report), mis sisaldab:
-  - testide tulemusi
-  - leitud defekte
-  - parandatud vigade kirjeldusi
-- GitHub repository commit history ja CI testide tulemused
+- Testjuhtumite kirjeldused
+- Unit-testid
+- Integratsioonitestid
+- Postmani testkollektsioonid
+- Testimise kokkuvõte (Test Summary Report)
+- Defektide loetelu
+
+### Test Metrics
+
+Jälgitavad mõõdikud:
+
+- Läbitud testide arv
+- Ebaõnnestunud testide arv
+- Defektide arv
+- Kriitiliste vigade arv
+- Testkatvus backendis (unit test coverage)
